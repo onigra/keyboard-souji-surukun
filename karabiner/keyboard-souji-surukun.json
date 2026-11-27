@@ -1,0 +1,25 @@
+{
+  "title": "keyboard-souji-surukun",
+  "rules": [
+    {
+      "description": "キーボード掃除する君",
+      "description_notes": [
+        "キーボードを拭くときだけこのルールを有効にしてください。",
+        "掃除が終わったら必ず無効に戻してください。",
+        "掃除中の解除はキーボードではできません。マウスで Karabiner の設定を開き、ルールを無効にしてください。"
+      ],
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "any": "key_code",
+            "modifiers": {
+              "optional": ["any"]
+            }
+          },
+          "to": []
+        }
+      ]
+    }
+  ]
+}
